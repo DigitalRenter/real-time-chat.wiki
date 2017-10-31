@@ -15,7 +15,9 @@ app_key and secret are the key and password you were provided with from the thir
 
 * real-time-chat
 Clone the project using git clone
+
 cd real-time-chat
+
 with any one the the servers described above running, 
 Do ` node socket.js ` to establish the connection between the websocket and the server.
 you should see listening on port 3000.
