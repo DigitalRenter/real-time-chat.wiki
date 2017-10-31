@@ -15,8 +15,7 @@ app_key and secret are the key and password you were provided with from the thir
 
 * real-time-chat
 Clone the project using git clone
-
-cd real-time-chat
+ ` cd real-time-chat`
 
 with any one the the servers described above running, 
 Do ` node socket.js ` to establish the connection between the websocket and the server.
@@ -27,4 +26,4 @@ then you can now serve the application with php artisan serv.
 Test the application by:
 Open two browser windows and in each visit the url ` base_url/test `
 base url can either be ` localhost:8000 ` or ` 127.0.0.1:8000 ` or infact ` hostname:port/test `
-visiting the route/test
+visiting the route/test from here you can now send message from one browser window to another and see it occure in realtime.
