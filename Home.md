@@ -7,7 +7,7 @@ Welcome to the real-time-chat wiki!
 ### Proceedure
 Download and install the steaming server for 
 * Radis,
-Follow the installation instructions found in the link https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04. After the installation you can start the server by just running the command redis-server on the terminal if  you are in linux or command prompt if you are using windows.you will find the appropriate command to start your server from the link provided.
+Follow the installation instructions found in the link https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-redis-on-ubuntu-16-04. After the installation you can start the server by just running the command `redis-server` on the terminal if  you are in linux or command prompt if you are using windows.you will find the appropriate command to start your server from the link provided.
 
 * Slanger,
  Follow the installation instruction on https://github.com/stevegraham/slanger. after successfull installation of the server you should start it with the command ` slanger --app_key 765ec374ae0a69f4ce44 --secret secret -r hostname:6379 ` .
